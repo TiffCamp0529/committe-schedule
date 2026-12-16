@@ -38,8 +38,8 @@ window.COMMITTEE_SCHEDULE = {
     {
       name: "Convocation Committee",
       day: "Tuesday",
-      start: "9:00 AM",
-      end: "9:45 AM",
+      start: "10:30 AM",
+      end: "11:30 AM",
       frequency: "biweekly",
       color: "sky",
       type: "committee",
@@ -170,10 +170,11 @@ window.COMMITTEE_SCHEDULE = {
       day: "Tuesday",
       start: "12:00 PM",
       end: "1:00 PM",
-      frequency: "weekly",
+      frequency: "biweekly",
       color: "coral",
       type: "committee",
       notes: ""
     }
   ]
 };
+
