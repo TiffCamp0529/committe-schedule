@@ -22,8 +22,8 @@
    ========================================================================== */
 
 window.COMMITTEE_SCHEDULE = {
-  semester: "Fall 2026",
-  lastUpdated: "August 11, 2026",
+  semester: "Spring 2027",
+  lastUpdated: "12/16/2026",
   committees: [
     {
       name: "SPC",
