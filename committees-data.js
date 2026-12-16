@@ -31,7 +31,7 @@ window.COMMITTEE_SCHEDULE = {
       start: "4:00 PM",
       end: "5:00 PM",
       frequency: "weekly",
-      color: "blue",
+      color: "gold",
       type: "committee",
       notes: ""
     },
@@ -71,7 +71,7 @@ window.COMMITTEE_SCHEDULE = {
       start: "3:00 PM",
       end: "4:00 PM",
       frequency: "weekly",
-      color: "gold",
+      color: "slate",
       type: "committee",
       notes: ""
     },
@@ -81,7 +81,7 @@ window.COMMITTEE_SCHEDULE = {
       start: "4:00 PM",
       end: "5:00 PM",
       frequency: "weekly",
-      color: "coral",
+      color: "slate",
       type: "committee",
       notes: ""
     },
@@ -101,7 +101,7 @@ window.COMMITTEE_SCHEDULE = {
       start: "4:00 PM",
       end: "5:00 PM",
       frequency: "weekly",
-      color: "navy",
+      color: "plum",
       type: "committee",
       notes: "Room: Lincoln 201"
     },
@@ -148,30 +148,30 @@ window.COMMITTEE_SCHEDULE = {
     {
       name: "SAAS 1",
       day: "Monday",
-      start: "9:00 AM",
-      end: "10:00 AM",
-      frequency: "weekly",
+      start: "3:00 PM",
+      end: "4:00 PM",
+      frequency: "biweekly",
       color: "blue",
       type: "committee",
       notes: "Room: Draper 307"
     },
     {
       name: "SAAS 2",
-      day: "Monday",
-      start: "9:00 AM",
-      end: "10:00 AM",
-      frequency: "weekly",
+      day: "Wednesday",
+      start: "3:00 PM",
+      end: "4:00 PM",
+      frequency: "biweekly",
       color: "blue",
       type: "committee",
       notes: "Room: Draper 307"
     },
     {
       name: "IRB",
-      day: "Monday",
-      start: "9:00 AM",
-      end: "10:00 AM",
+      day: "Tuesday",
+      start: "12:00 PM",
+      end: "1:00 PM",
       frequency: "weekly",
-      color: "blue",
+      color: "coral",
       type: "committee",
       notes: ""
     }
