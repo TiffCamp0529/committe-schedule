@@ -174,6 +174,16 @@ window.COMMITTEE_SCHEDULE = {
       color: "coral",
       type: "committee",
       notes: ""
+    },
+    {
+      name: "EPC",
+      day: "Wednesday",
+      start: "2:00 PM",
+      end: "3:00 PM",
+      frequency: "biweekly",
+      color: "chartreuse",
+      type: "committee",
+      notes: ""
     }
   ]
 };
