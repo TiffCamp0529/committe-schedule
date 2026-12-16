@@ -27,9 +27,9 @@ window.COMMITTEE_SCHEDULE = {
   committees: [
     {
       name: "SPC",
-      day: "Monday",
-      start: "4:00 PM",
-      end: "5:00 PM",
+      day: "Friday",
+      start: "3:00 PM",
+      end: "4:00 PM",
       frequency: "weekly",
       color: "gold",
       type: "committee",
